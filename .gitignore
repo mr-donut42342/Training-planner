@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Файлы данных (если не хотите хранить тренировки в репозитории)
+training_data.json
+
+# Логи и временные файлы
+*.log
+*.tmp
